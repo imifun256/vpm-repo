@@ -1,0 +1,27 @@
+{
+  "name": "imifun VPM Repository",
+  "id": "com.github.imifun256.vpm-repo",
+  "author": "いみふん！",
+  "url": "https://imifun256.github.io/vpm-repo/index.json",
+  "packages": {
+    "com.github.imifun256.recent-changes-highlight": {
+      "versions": [
+        {
+          "name": "com.github.imifun256.recent-changes-highlight",
+          "displayName": "Recent Changes Highlight",
+          "version": "1.0.0",
+          "description": "Projectウィンドウで最近インポート／変更されたアセットを新しい順に色分けし、親フォルダにも同じ色を付けるUnityエディタ拡張。表示件数（1〜10件）と色は設定可能。",
+          "unity": "2022.3",
+          "author": {
+            "name": "いみふん！",
+            "url": "https://imifun256.booth.pm/"
+          },
+          "type": "tool",
+          "vpmDependencies": {},
+          "url": "https://github.com/imifun256/vpm-repo/releases/download/v1.0.0/com.github.imifun256.recent-changes-highlight-1.0.0.zip",
+          "zipSHA256": "1b8fcc2bf1723cdb87de02c6737a72ecd81e887862145ca0e7a8689c6b48ea63"
+        }
+      ]
+    }
+  }
+}
