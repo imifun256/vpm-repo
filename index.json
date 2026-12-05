@@ -5,8 +5,8 @@
   "url": "https://imifun256.github.io/vpm-repo/index.json",
   "packages": {
     "com.github.imifun256.recent-changes-highlight": {
-      "versions": [
-        {
+      "versions": {
+        "1.0.0": {
           "name": "com.github.imifun256.recent-changes-highlight",
           "displayName": "Recent Changes Highlight",
           "version": "1.0.0",
@@ -19,9 +19,9 @@
           "type": "tool",
           "vpmDependencies": {},
           "url": "https://github.com/imifun256/vpm-repo/releases/download/v1.0.0/com.github.imifun256.recent-changes-highlight-1.0.0.zip",
-          "zipSHA256": "1b8fcc2bf1723cdb87de02c6737a72ecd81e887862145ca0e7a8689c6b48ea63"
+          "zipSHA256": "c7e48a32658a2588b1b19d7b19f494457bdddf45dd579faa8f4dead566c95259"
         }
-      ]
+      }
     }
   }
 }
